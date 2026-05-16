@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - ronnyprod</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #030303;
+            --bg-card: rgba(255, 255, 255, 0.03);
+            --border-color: rgba(255, 255, 255, 0.06);
+            --text-primary: #ffffff;
+            --text-secondary: rgba(255, 255, 255, 0.5);
+            --accent-color: #ffffff;
+            --glow-primary: radial-gradient(circle at 50% -20%, rgba(255, 255, 255, 0.12) 0%, transparent 50%);
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: var(--glow-primary);
+            z-index: -1;
+            pointer-events: none;
+            position: fixed;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 60px auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: var(--text-primary);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo svg {
+            width: 40px;
+            height: 40px;
+            fill: var(--bg-main);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin: 30px 0 15px 0;
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p, ul {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <div class="logo">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 4h6.5c2.5 0 4.5 1.8 4.5 4s-2 4-4.5 4H9v8H5V4h2zm2 6h4.5c1.4 0 2.5-1.1 2.5-2.5S14.9 5 13.5 5H9v5z"/>
+                        <polygon points="12,12 21,17 12,22"/>
+                    </svg>
+                </div>
+            </div>
+            <h1>Politique de Confidentialité</h1>
+            <p class="subtitle">Extension "ronnyprod Premium Downloader"</p>
+        </div>
+
+        <h2>1. Collecte et utilisation des données</h2>
+        <p>L'extension <strong>ronnyprod</strong> a été conçue en gardant votre confidentialité comme priorité absolue. Nous collectons uniquement les données strictement nécessaires au fonctionnement du service :</p>
+        <ul>
+            <li><span class="highlight">Authentification Discord :</span> Si vous choisissez de vous connecter, nous récupérons votre identifiant Discord (ID), votre nom d'utilisateur et votre avatar. Ces informations sont stockées localement sur votre navigateur et utilisées uniquement pour afficher votre profil premium au sein de l'extension.</li>
+            <li><span class="highlight">URL des vidéos (activeTab) :</span> Lorsque vous cliquez sur le bouton de téléchargement, l'URL de l'onglet actif (YouTube ou TikTok) est envoyée à notre API (<span class="highlight">api.ronnyprod.fr</span>) afin d'extraire les liens de téléchargement. Ces URLs ne sont pas stockées ni associées à votre profil.</li>
+        </ul>
+
+        <h2>2. Engagement de non-revente des données</h2>
+        <p>Nous respectons le Règlement du programme Chrome Web Store pour les développeurs et nous nous engageons formellement à respecter les points suivants :</p>
+        <ul>
+            <li>Nous <strong>ne vendons ni ne transférons</strong> vos données personnelles à des tiers.</li>
+            <li>Nous n'utilisons vos données <strong>à aucune autre fin</strong> que celle de vous fournir la fonctionnalité principale de l'extension (le téléchargement vidéo et l'accès premium).</li>
+            <li>Nous n'utilisons <strong>jamais</strong> vos données pour déterminer votre solvabilité ou à des fins publicitaires/commerciales.</li>
+        </ul>
+
+        <h2>3. Stockage local et Cookies</h2>
+        <p>L'extension utilise l'API <code>chrome.storage.local</code> pour sauvegarder de manière sécurisée et locale vos préférences de langue (Anglais ou Français) ainsi que votre session de connexion. Aucune donnée n'est traquée à des fins analytiques par des scripts tiers.</p>
+
+        <h2>4. Communication avec des serveurs tiers (Host Permissions)</h2>
+        <p>Pour assurer le téléchargement des médias et la progression en temps réel, l'extension communique exclusivement avec notre serveur sécurisé : <span class="highlight">api.ronnyprod.fr</span>. Le flux de progression (SSE) garantit que les conversions ont lieu sur notre infrastructure sans impacter les performances de votre appareil.</p>
+
+        <h2>5. Modifications de cette politique</h2>
+        <p>Toute modification de cette politique de confidentialité sera mise à jour sur cette même page. En continuant d'utiliser l'extension ronnyprod, vous acceptez les pratiques décrites dans cette politique.</p>
+
+        <div class="footer">
+            Dernière mise à jour : Mai 2026<br>
+            © ronnyprod - Tous droits réservés.
+        </div>
+    </div>
+
+</body>
+</html>
